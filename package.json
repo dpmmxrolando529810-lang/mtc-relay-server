@@ -1,0 +1,1 @@
+{"name":"mtc-relay","type":"module","scripts":{"start":"node server.mjs"},"dependencies":{"ws":"^8.18.0"}}
